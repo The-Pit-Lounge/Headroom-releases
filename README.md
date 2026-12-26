@@ -28,6 +28,7 @@ It does not guess from a table of "best settings". Every result comes from measu
 - **Three ways to choose.** After the measurements you pick what to apply as Quick pick (Safe, Balanced or Max smooth), Guided (one yes or no at a time) or the Full list. The graphs follow your choice, and Headroom remembers it.
 - **See how far along you are.** While Headroom measures, the page shows the time left in big numbers, which test is running right now, and the seven steps as one bar with a small field for every measurement.
 - **Graphs you can read at a glance.** Every graph card shows the hill of your frames with green where it is good and red where it is too slow, and two speedometers beside it: how many frames are fast enough, and how close the CPU or GPU is to its limit. Your starting point stays visible in lilac.
+- **Change what matters most while you choose.** On the Choose page you can drag the priority dot and Headroom builds new packages from the same measurements. Settings has a switch for which mode (Quick pick, Guided or Full list) the page starts in.
 - **Spoken explanations.** A small speaker button beside each heading: press it and a voice explains in a few words what that part does. The numbers above the lap map have them too.
 - **Safe by design.** Your settings file is backed up before anything changes, you choose what to apply at the end, and everything can be undone.
 - **Screens and VR.** Single screen, triples and OpenXR VR.
