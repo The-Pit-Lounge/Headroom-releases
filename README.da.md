@@ -19,6 +19,7 @@ Programmet gætter ikke ud fra en tabel med "de bedste indstillinger". Alt komme
 - **Live grafer under målingen.** Hvor dine billeder lander, og hvor lang tid CPU og GPU bruger pr. billede, tegnet live mod dit udgangspunkt. Banekortet og graferne er på samme skærm, og du klikker på en af dem for at gøre den stor.
 - **Tre måder at vælge på.** Efter målingerne vælger du, hvad der skal ændres, som Quick pick (Safe, Balanced eller Max smooth), Guided (ét ja eller nej ad gangen) eller hele listen. Graferne følger dit valg, og Headroom husker det.
 - **Se hvor langt du er.** Mens Headroom måler, viser siden tid tilbage med store tal, hvilken test der kører lige nu, og de syv trin som én bjælke med et lille felt for hver måling.
+- **Grafer du kan aflæse med et blik.** Hvert grafkort viser en bakke af dine billeder, grøn hvor det er godt og rød hvor det er for langsomt, med to speedometre ved siden af: hvor mange billeder der er hurtige nok, og hvor tæt CPU eller GPU er på sin grænse. Dit udgangspunkt står stadig i lilla.
 - **Talte forklaringer.** En lille højttalerknap ved hver overskrift: tryk, så forklarer en stemme med få ord, hvad den del gør, også for tallene over banekortet (forklaringerne er på engelsk).
 - **Hak bliver vist, ikke skjult.** Et banekort viser, hvor på runden billedhastigheden dykker, og hvor der er hak.
 - **What it costs.** En tabel over, hvad hver indstilling koster i CPU-tid, GPU-tid og 1 % low, bygget op af alle dine tests.
