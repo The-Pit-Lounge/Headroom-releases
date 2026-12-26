@@ -21,6 +21,7 @@ Programmet gætter ikke ud fra en tabel med "de bedste indstillinger". Alt komme
 - **Se hvor langt du er.** Mens Headroom måler, viser siden tid tilbage med store tal, hvilken test der kører lige nu, og de syv trin som én bjælke med et lille felt for hver måling.
 - **Grafer du kan aflæse med et blik.** Hvert grafkort viser en bakke af dine billeder, grøn hvor det er godt og rød hvor det er for langsomt, med to speedometre ved siden af: hvor mange billeder der er hurtige nok, og hvor tæt CPU eller GPU er på sin grænse. Dit udgangspunkt står stadig i lilla.
 - **Ændr hvad der er vigtigst, mens du vælger.** På Vælg-siden kan du trække i prioritetsprikken, og Headroom laver nye pakker ud fra de samme målinger. I Indstillinger kan du vælge, om siden starter som Quick pick, Guided eller Fuld liste.
+- **De sidste FPS, af sig selv.** Hvis din kombination mangler få FPS i forhold til målet, kan Headroom selv tilføje de næste indstillinger, der er målt til at hjælpe, og måle igen (op til to ekstra runder, kan slås fra i Indstillinger). Stemmen følger også det lydkort, iRacing bruger, og graferne er glattere og mere detaljerede.
 - **Talte forklaringer.** En lille højttalerknap ved hver overskrift: tryk, så forklarer en stemme med få ord, hvad den del gør, også for tallene over banekortet (forklaringerne er på engelsk).
 - **Hak bliver vist, ikke skjult.** Et banekort viser, hvor på runden billedhastigheden dykker, og hvor der er hak.
 - **What it costs.** En tabel over, hvad hver indstilling koster i CPU-tid, GPU-tid og 1 % low, bygget op af alle dine tests.
